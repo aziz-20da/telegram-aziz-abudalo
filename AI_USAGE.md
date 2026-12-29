@@ -4,8 +4,7 @@
 **Screen:** 3 — Verification Code  
 **Technology:** React Native, Expo Router, TypeScript, Expo Go
 
-## أولًا: الطلب الموجّه إلى ChatGPT — User Request
-
+## أولًا: الطلب الموجّه إلى Claud ai
 بدي منك تكتبلي برومبت احترافي ومفصل لإنشاء شاشة **Verification Code** لتطبيق Telegram Clone باستخدام React Native وExpo Router وTypeScript.
 
 بدي الشاشة تكون مشابهة لتصميم Telegram على أندرويد، وتحتوي على:
@@ -20,8 +19,7 @@
 
 أعطيني برومبت إنجليزي كامل أقدر أستخدمه مع أداة ذكاء اصطناعي لتوليد الشاشة، ويكون فيه جميع الوظائف والتنقل، مش مجرد تصميم ثابت.
 
-## ثانيًا: رد ChatGPT — AI-Generated Prompt
-.
+ثانيا رد الكلاود .
 You are a senior React Native engineer. Build a fully functional "Verification Code" screen for a Telegram Clone app. It must have working state, validation, error handling and navigation, not just a static layout.
 
 ## PROJECT CONTEXT
